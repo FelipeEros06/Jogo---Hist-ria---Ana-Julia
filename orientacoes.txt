@@ -1,0 +1,3 @@
+OLÁ! Para conseguir jogar nosso jogo, é só clicar duas vezes no arquivo "index.html". Divirta-se!!!
+
+*Para uma melhor experiência, recomendamos que jogue em tela cheia. É só apertar a tecla f11!

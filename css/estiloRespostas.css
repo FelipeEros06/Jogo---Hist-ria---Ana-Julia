@@ -1,0 +1,150 @@
+*{
+    margin: 0px;
+}
+
+@font-face {
+    font-family: 'titulo';
+    src: url('fontes/Morally\ Serif.otf') format('truetype');
+}
+
+body {
+    font-family: 'Trebuchet MS';
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+html {
+    --s: 55px;
+    --c1: #b09f79;
+    --c2: #476074;
+
+    --_g: #0000 83%,var(--c1) 85% 99%,#0000 101%;
+    background:
+    radial-gradient(27% 29% at right ,var(--_g)) calc(var(--s)/ 2) var(--s),
+    radial-gradient(27% 29% at left  ,var(--_g)) calc(var(--s)/-2) var(--s),
+    radial-gradient(29% 27% at top   ,var(--_g)) 0 calc(var(--s)/ 2),
+    radial-gradient(29% 27% at bottom,var(--_g)) 0 calc(var(--s)/-2)
+    var(--c2);
+    background-size: calc(2*var(--s)) calc(2*var(--s));
+}
+
+h1 {
+    font-family: 'titulo';
+    font-weight: lighter;
+    font-size: 60px;
+    color: #f0e7d4;
+    margin-bottom: 24px;
+}
+
+.resposta_card {
+    display: flex;
+    background-color: #f0e7d4;
+    border: 2px solid #e1cea4;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px 0;
+    box-shadow: 0 3px 6px #2c1507;
+    align-items: flex-start;
+    width: 1000px;
+    max-width: 90%;
+    min-width: 500px;
+    box-sizing: border-box;
+}
+
+.numero_questao {
+    background-color: #476074;
+    font-family: 'titulo';
+    font-size: 26px;
+    color: #f0e7d4;
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.conteudo_resposta {
+    display: flex;
+    flex-direction: column;
+}
+
+.resposta_correta {
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 8px;
+    color: #2a3d4c;
+}
+
+.explicacao {
+    font-size: 1em;
+    color: #2c1507;
+}
+
+button {
+    background-color: #e1cea4;
+    border-color: #e1cea4;
+    border-width: 2px;
+    border-radius: 16px;
+    font-size: 1.3em;
+    font-family: 'Trebuchet MS';
+    color: #2a3d4c;
+    padding: 10px 24px;
+    height: 60px;
+    width: auto;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e1cea4;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #e1cea4;
+    transform: scale(1.03);
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.95);
+    border-style: none;
+    background-color: #b09f79;
+    box-shadow: none;
+}
+
+button:focus {
+    outline: #2a3d4c;
+}
+
+#tela_inicial {
+    font-size: 54px;
+    position: fixed;
+    top: 40px;
+    left: 50px;
+    color: #e1cea4;
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.2s ease, transform 0.2s ease;  
+    font-variation-settings:
+    'FILL' 1,
+    'wght' 700,
+    'GRAD' 200,
+    'opsz' 48;
+}
+
+#tela_inicial:hover {
+    transform: scale(1.08);
+}
+
+#tela_inicial:active {
+    transform: scale(0.94);
+    color: #b09f79;
+}

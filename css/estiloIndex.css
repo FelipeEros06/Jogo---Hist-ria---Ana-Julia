@@ -1,0 +1,205 @@
+* {
+    margin: 0px;
+}
+
+@font-face {
+    font-family: 'titulo';
+    src: url('fontes/Morally\ Serif.otf') format('truetype');
+}
+
+:root {
+    --cor-fundo1: #b09f79;
+    --cor-fundo2: #476074;
+
+    --cor-container: #e1cea4;
+    --cor-sombra: #2c1507;
+
+    --cor-titulo: #476074;
+    --cor-pergunta: #2c1507;
+    --cor-texto-alt: #344958;
+
+    --cor-alt-fundo: #f0e7d4;
+    --cor-alt-hover: #c5d1db;
+
+    --cor-botao: #476074;
+    --cor-botao-texto: #f0e7d4;
+    --cor-botao-ativo: #2a3d4c;
+    --cor-outline: #2c1507;
+
+    --cor-resultado: #448562;
+}
+
+html {
+    backface-visibility: hidden;
+        --s: 55px; /* control the size*/
+    --c1: #b09f790e;
+    --c2: var(--cor-botao-texto);
+
+    --_g: #0000 83%,var(--c1) 85% 99%,#0000 101%;
+    background:
+    radial-gradient(27% 29% at right ,var(--_g)) calc(var(--s)/ 2) var(--s),
+    radial-gradient(27% 29% at left  ,var(--_g)) calc(var(--s)/-2) var(--s),
+    radial-gradient(29% 27% at top   ,var(--_g)) 0 calc(var(--s)/ 2),
+    radial-gradient(29% 27% at bottom,var(--_g)) 0 calc(var(--s)/-2)
+    var(--c2);
+    background-size: calc(2*var(--s)) calc(2*var(--s));
+}
+
+body {
+    font-family: 'Trebuchet MS';
+    /* background-color: var(--cor-botao-texto); */
+}
+
+#borda {
+    border-radius: 30px;
+    border-style: solid;
+    border-width: 5px;
+    border-color: var(--cor-container);
+    padding: 40px;
+    width: 560px;
+    margin-left: 70px;  
+    background-color: var(--cor-alt-fundo);
+    /* box-shadow: 0 3px 8px var(--cor-sombra); */
+}
+
+h1 {
+    letter-spacing: 1px;
+    text-align: center;
+    font-family: 'titulo';
+    font-size: 80px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    color: var(--cor-titulo);
+    font-weight: lighter;
+}
+
+h2 {
+    font-size: 40px;
+    display: inline;
+    color: var(--cor-titulo);
+}
+
+b {
+    font-size: 30px;
+    color: var(--cor-pergunta);
+}
+
+nav {
+    background-color: var(--cor-container);
+    height: 20px;
+    padding: 25px;
+    text-align: center;
+}
+
+nav a {
+    font-size: 19px;
+    text-decoration: none;
+    margin-right: 15px;
+    position: relative;
+}
+
+nav a:link {
+    color: var(--cor-pergunta);
+}
+
+nav a:visited {
+    color: var(--cor-texto-alt);
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0;
+    height: 2px;
+    background: currentColor;
+    transition: width 0.3s ease;
+}
+
+nav a:hover {
+    font-weight: bold;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:active {
+    color: var(--cor-resultado);
+    transform: scale(0.95);
+}
+
+#iniciar {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    background-color: var(--cor-botao);
+    border-color: var(--cor-botao);
+    border-width: 3px;
+    border-radius: 30px;
+    font-size: 1.7em;
+    font-family: 'Trebuchet MS';
+    color: var(--cor-botao-texto);
+    padding: 10px 40px;
+    height: 70px;
+    width: auto;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 40px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--cor-botao);
+    border-style: solid;
+    border-width: 2px;
+    border-color: var(--cor-botao);
+    transform: scale(1.03);
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.95);
+    border-style: none;
+    background-color: var(--cor-botao-ativo);
+    box-shadow: none;
+}
+
+button:focus {
+    outline: var(--cor-outline);
+}
+
+#quem_somos {
+    font-size: 50px;
+    position: fixed;
+    margin-top: 40px;
+    left: 50px;
+    color: #476074;
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.2s ease, transform 0.2s ease;  
+    font-variation-settings:
+    'FILL' 1,
+    'wght' 700,
+    'GRAD' 200,
+    'opsz' 48
+}
+
+#quem_somos:hover {
+    transform: scale(1.08);
+}
+
+#quem_somos:active {
+    transform: scale(0.94);
+    color: #6a8194;
+}
+
+#coluna_grega {
+    opacity: 0.7;
+    position: absolute;
+    height: 50vh;
+    right: 10vw;
+    bottom: 16vh;
+    z-index: -1;
+}

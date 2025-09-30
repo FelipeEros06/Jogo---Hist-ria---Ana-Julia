@@ -1,0 +1,97 @@
+*{
+    margin: 0px;
+}
+
+body {
+    background-color: #e1cea4;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    width: 100%;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+.card{
+    aspect-ratio: 3/4;
+    width: 100%;
+    border: 5px;
+    position: relative;
+    transition: all 400ms ease;
+    transform-style: preserve-3d;
+}
+
+.face {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border: 2px solid #b09f79;
+    border-radius: 5px;
+    transition: all 4000ms ease;
+}
+
+.front {
+    transform: rotateY(180deg);
+}
+
+.back {
+    backface-visibility: hidden;
+        --s: 16px; /* control the size*/
+    --c1: #b09f79;
+    --c2: #476074;
+
+    --_g: #0000 83%,var(--c1) 85% 99%,#0000 101%;
+    background:
+    radial-gradient(27% 29% at right ,var(--_g)) calc(var(--s)/ 2) var(--s),
+    radial-gradient(27% 29% at left  ,var(--_g)) calc(var(--s)/-2) var(--s),
+    radial-gradient(29% 27% at top   ,var(--_g)) 0 calc(var(--s)/ 2),
+    radial-gradient(29% 27% at bottom,var(--_g)) 0 calc(var(--s)/-2)
+    var(--c2);
+    background-size: calc(2*var(--s)) calc(2*var(--s));
+}
+
+.revela-carta{
+    transform: rotateY(180deg);
+}
+
+.carta-desabilitada{
+    filter: saturate(0);
+    opacity: 0.5;
+}
+
+#tela_inicial {
+    font-size: 50px;
+    position: fixed;
+    top: 40px;
+    left: 50px;
+    color: #476074;
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.2s ease, transform 0.2s ease;  
+    font-variation-settings:
+    'FILL' 1,
+    'wght' 700,
+    'GRAD' 200,
+    'opsz' 48
+}
+
+#tela_inicial:hover {
+    transform: scale(1.08);
+}
+
+#tela_inicial:active {
+    transform: scale(0.94);
+    color: #6a8194;
+}
+
+/* #coluna {
+    opacity: 50;
+    position: fixed;
+    height: 50vh;
+    left: 50px;
+    bottom: 0px;
+} */
+

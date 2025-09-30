@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'titulo';
+    src: url('fontes/Morally Serif.otf') format('truetype');
+}
+
+body {
+    font-family: 'Trebuchet MS';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+html {
+    --s: 55px;
+    background:
+        radial-gradient(27% 29% at right, #0000 83%, #b09f79 85% 99%, #0000 101%) calc(var(--s)/2) var(--s),
+        radial-gradient(27% 29% at left , #0000 83%, #b09f79 85% 99%, #0000 101%) calc(var(--s)/-2) var(--s),
+        radial-gradient(29% 27% at top  , #0000 83%, #b09f79 85% 99%, #0000 101%) 0 calc(var(--s)/2),
+        radial-gradient(29% 27% at bottom, #0000 83%, #b09f79 85% 99%, #0000 101%) 0 calc(var(--s)/-2) #476074;
+    background-size: calc(2*var(--s)) calc(2*var(--s));
+}
+
+.container_explicacao {
+    background-color: #e1cea4;
+    padding: 40px 50px 0px 50px;
+    border-radius: 24px;
+    box-shadow: 0 4px 8px #2c1507;
+    max-width: 1000px;
+    width: 80%;
+}
+
+h1 {
+    font-family: 'titulo';
+    font-size: 50px;
+    font-weight: lighter;
+    margin-bottom: 25px;
+    color: #476074;
+}
+
+p {
+    text-indent: 30px;
+    font-size: 1.3em;
+    line-height: 1.6;
+    color: #2c1507;
+    margin-bottom: 35px;
+}
+
+button {
+    background-color: #476074;
+    border-color: #476074;
+    border-width: 2px;
+    border-radius: 16px;
+    font-size: 1.4em;
+    font-family: 'Trebuchet MS';
+    color: #f0e7d4;
+    padding: 10px 24px;
+    height: 60px;
+    width: auto;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #476074;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #476074;
+    transform: scale(1.03);
+}
+
+button:active {
+    transform: scale(0.95);
+    border-style: none;
+    background-color: #2a3d4c;
+    box-shadow: none;
+}
+
+button:focus {
+    outline: #2a3d4c;
+}
+
+button.hidden {
+    display: inline-block;
+}
+
+.subtopico {
+    background-color: #f0e7d4;
+    border-radius: 12px;
+    padding: 12px 18px;
+    text-align: left;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.subtopico h2 {
+    font-family: 'titulo';
+    font-size: 26px;
+    color: #476074;
+    margin: 0;
+    font-weight: lighter;
+    margin-bottom: 10px;
+}
+
+.container_explicacao p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    color: #2c1507;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.estrela_linhas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.linha {
+    flex: 1;
+    height: 2px;
+    background-color: #476074;
+    margin: 0 15px;
+}
+
+.estrela {
+    font-size: 24px;
+    color: #476074;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+    height: 300px;
+    border-radius: 24px;
+}
+
+.legenda {
+    display: block;
+    text-align: center;
+    margin-top: 8px;
+    margin-bottom: 24px;
+    font-style: italic;
+    color: #476074;
+}
+
+#tela_inicial {
+    font-size: 54px;
+    position: fixed;
+    top: 40px;
+    left: 50px;
+    color: #e1cea4;
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.2s ease, transform 0.2s ease;
+    font-variation-settings:
+        'FILL' 1,
+        'wght' 700,
+        'GRAD' 200,
+        'opsz' 48;
+}
+
+#tela_inicial:hover {
+    transform: scale(1.08);
+}
+
+#tela_inicial:active {
+    transform: scale(0.94);
+    color: #b09f79;
+}
